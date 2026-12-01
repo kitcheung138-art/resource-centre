@@ -10,7 +10,7 @@ AVAILABLE = "Yes"
 LOANED = "No"
 
 
-cameras = [
+cameras = [#33
     ["C001", "Nikon COOLPIX L32", AVAILABLE, ""],
     ["C002", "Canon PowerShot A4000 IS", AVAILABLE, ""],
     ["C003", "Olympus TG-6 Tough", AVAILABLE, ""],
